@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/characters/decepticons/ravage/"}
+{"dg-publish":true,"permalink":"/characters/decepticons/ravage/","dg-note-properties":{}}
 ---
 
 

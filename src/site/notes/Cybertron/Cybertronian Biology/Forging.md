@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/cybertron/cybertronian-biology/forging/"}
+{"dg-publish":true,"permalink":"/cybertron/cybertronian-biology/forging/","dg-note-properties":{}}
 ---
 
 
@@ -14,5 +14,5 @@ Sparks ignite very rarely, with some hot spots producing a handful of Cybertroni
 
 In the wake of the [[Cybertron/History/The Quintesson War/Quintesson War\|Quintesson War]], the vast majority of the Cybertronian population was dead. Fearing the return of the [[Quintessons\|Quintessons]], an impending population crisis, and believing that the only way to secure Cybertron’s future was to replenish its military and work force as fast as possible, [[Characters/Primacy/Nominus Prime\|Nominus Prime]] authorized the beginnings of what would become [[Cybertron/Cybertronian Biology/Cold Construct\|cold construction]]. 
 ##### Notes
-- No mechanical species is capable of sexual reproduction. It’s one of the key factors that determines whether a species is organic or mechanical. 
-- [[Cybertron/Polities/Tarn\|Tarn]] has the most productive sparkfields on Cybertron, when it comes to the amount of ignitions
+- No mechanical species in Mirror Mirror is capable of sexual reproduction. It’s one of the key factors that determines whether a species is organic or mechanical. 
+- [[Cybertron/Polities/Tarn\|Tarn]] has the most productive sparkfields on Cybertron, when it comes to the amount of ignitions. 

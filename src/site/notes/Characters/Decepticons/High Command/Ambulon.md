@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/characters/decepticons/high-command/ambulon/"}
+{"dg-publish":true,"permalink":"/characters/decepticons/high-command/ambulon/","dg-note-properties":{}}
 ---
 
 

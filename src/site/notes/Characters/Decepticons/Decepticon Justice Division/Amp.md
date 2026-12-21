@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/characters/decepticons/decepticon-justice-division/amp/"}
+{"dg-publish":true,"permalink":"/characters/decepticons/decepticon-justice-division/amp/","dg-note-properties":{}}
 ---
 
 >[!warning] 

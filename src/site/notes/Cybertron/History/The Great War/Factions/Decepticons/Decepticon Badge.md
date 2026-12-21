@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/cybertron/history/the-great-war/factions/decepticons/decepticon-badge/"}
+{"dg-publish":true,"permalink":"/cybertron/history/the-great-war/factions/decepticons/decepticon-badge/","dg-note-properties":{}}
 ---
 
 >[!warning] 

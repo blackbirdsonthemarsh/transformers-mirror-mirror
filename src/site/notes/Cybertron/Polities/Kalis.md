@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/cybertron/polities/kalis/"}
+{"dg-publish":true,"permalink":"/cybertron/polities/kalis/","dg-note-properties":{}}
 ---
 
 >[!warning] 

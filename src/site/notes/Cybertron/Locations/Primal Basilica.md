@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/cybertron/locations/primal-basilica/"}
+{"dg-publish":true,"permalink":"/cybertron/locations/primal-basilica/","dg-note-properties":{}}
 ---
 
 >[!warning] 

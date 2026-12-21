@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/characters/decepticons/flip-sides/"}
+{"dg-publish":true,"permalink":"/characters/decepticons/flip-sides/","dg-note-properties":{}}
 ---
   
 >[!warning] 

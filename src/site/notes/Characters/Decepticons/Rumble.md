@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/characters/decepticons/rumble/"}
+{"dg-publish":true,"permalink":"/characters/decepticons/rumble/","dg-note-properties":{}}
 ---
 
 

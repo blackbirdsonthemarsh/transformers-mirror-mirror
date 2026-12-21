@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/cybertron/locations/sea-of-rust/"}
+{"dg-publish":true,"permalink":"/cybertron/locations/sea-of-rust/","dg-note-properties":{}}
 ---
   
 >[!warning] 
@@ -13,4 +13,4 @@ The city of [[Cybertron/Polities/Polyhex\|Polyhex]] floats over its shores, and 
 ##### Notes
 ---
 - The Sea of Rust, much like the [[Cybertron/Locations/Mithril Sea\|Mithril Sea]] and the [[Cybertron/Locations/Argon Sea\|Argon Sea]] are actual bodies of water in Mirror Mirror. These three seas are not the only seas on Cybertron, either, but they are the only seas relevant to Cybertronian civilization, because the others are too far from any [[Cybertron/Cybertronian Biology/Sparkfield\|hot spots]] to have any meaningful population. 
-- While Beast Wars: Uprising is not a continuity I’m particularly fond of (the Beast Wars sections of the franchise have consistently failed to grab me) it has one of the richest depictions of Cybertron (the planet) the franchise has ever had, incorporating all sorts of obscure locations and fleshing out existing ones. Thus, its depiction of Cybertron has heavily influenced Mirror Mirror. Though, a lot of details are flat-out made up. 
+- While Beast Wars: Uprising is not a continuity I’m particularly fond of (the Beast Wars sections of the franchise have consistently failed to grab me) it has one of the richest depictions of Cybertron (the planet) the franchise has ever had, incorporating all sorts of obscure locations and fleshing out existing ones. Thus, its depiction of Cybertron’s geography has influenced Mirror Mirror. Though, a lot of details are flat-out made up. 

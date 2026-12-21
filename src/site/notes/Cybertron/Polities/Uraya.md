@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/cybertron/polities/uraya/"}
+{"dg-publish":true,"permalink":"/cybertron/polities/uraya/","dg-note-properties":{}}
 ---
 
 >[!warning] 

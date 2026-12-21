@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/cybertron/technology/transwarp/"}
+{"dg-publish":true,"permalink":"/cybertron/technology/transwarp/","dg-note-properties":{}}
 ---
 
 

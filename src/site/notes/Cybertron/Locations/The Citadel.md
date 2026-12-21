@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/cybertron/locations/the-citadel/"}
+{"dg-publish":true,"permalink":"/cybertron/locations/the-citadel/","dg-note-properties":{}}
 ---
 
 >[!warning] 

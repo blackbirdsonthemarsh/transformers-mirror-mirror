@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/characters/decepticons/decepticon-justice-division/forestock/"}
+{"dg-publish":true,"permalink":"/characters/decepticons/decepticon-justice-division/forestock/","dg-note-properties":{}}
 ---
 
 

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/cybertron/polities/praxus/"}
+{"dg-publish":true,"permalink":"/cybertron/polities/praxus/","dg-note-properties":{"aliases":null}}
 ---
 
 >[!warning] 

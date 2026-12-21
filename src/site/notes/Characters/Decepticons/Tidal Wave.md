@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/characters/decepticons/tidal-wave/"}
+{"dg-publish":true,"permalink":"/characters/decepticons/tidal-wave/","dg-note-properties":{}}
 ---
 
 

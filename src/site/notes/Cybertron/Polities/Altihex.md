@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/cybertron/polities/altihex/"}
+{"dg-publish":true,"permalink":"/cybertron/polities/altihex/","dg-note-properties":{}}
 ---
 
 >[!warning] 
